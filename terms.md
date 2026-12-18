@@ -90,8 +90,12 @@ Friends, squads, comments and shared photos are for encouragement. When you use 
 We have **no tolerance** for objectionable content or abusive users. You can remove a friend at any
 time.
 
-To report content or a user, email TechKayeni@gmail.com. We review reports within 24 hours and will
-remove content and accounts that break these rules.
+**Reporting and blocking.** To report a person, comment or photo, open their profile or press and hold
+the comment and choose **Report**. You can also email TechKayeni@gmail.com. We review reports within
+24 hours, remove content that breaks these rules, and suspend or delete the accounts that posted it.
+You can **block** anyone: they're removed from your friends, can't send you requests, comment on or
+like your workouts, and you won't see anything they post. Manage blocked people in
+**Settings → Account → Blocked People**.
 
 ## 7. Our app
 

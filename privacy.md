@@ -66,7 +66,10 @@ When you are signed in:
   of that squad. Coaches can assign workouts to the squad.
 
 People only become your friends when one of you sends a request and the other accepts it. You can
-remove a friend at any time.
+remove or block anyone at any time.
+
+- **Reports** you send (who or what you reported, why, and a copy of the comment) go only to us, so we
+  can review them. The person you report isn't told who reported them.
 
 ## 4. Services we use
 
@@ -94,7 +97,8 @@ write at any time in the **Health** app under **Sharing → Apps**.
 ## 7. How long we keep information
 
 Information on your phone stays until you delete it or delete the app. Account and shared
-information on our servers stays while your account exists.
+information on our servers stays while your account exists. We keep reports for up to one year after
+we've dealt with them, to spot repeated abuse.
 
 ## 8. Deleting your account
 
@@ -103,7 +107,7 @@ Go to **Settings → Account → Delete Account**. This removes from our servers
 - profile and username;
 - shared workout summaries, with their likes and comments;
 - public progress photos;
-- activity inbox, friend requests and friendships.
+- activity inbox, friend requests, friendships and the list of people you blocked.
 
 It also removes you from any squads and challenges, and deletes challenges you created.
 
