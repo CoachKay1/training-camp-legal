@@ -89,8 +89,9 @@ can unlock Pro features.
 
 ## 6. Apple Health
 
-Information from Apple Health is used only to show and import your workouts and to save your
-workouts and food log back to Health if you ask. It is never sent to our servers, never shared with
+Information from Apple Health is used only to show and import your workouts, to show the active and
+resting calories you've burned next to the calories you've eaten, and to save your workouts and food
+log back to Health if you ask. It is never sent to our servers, never shared with
 friends, never used for advertising and never sold. You can change what Training Camp can read or
 write at any time in the **Health** app under **Sharing → Apps**.
 
